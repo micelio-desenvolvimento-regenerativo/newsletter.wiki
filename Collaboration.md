@@ -9,7 +9,7 @@ Once or twice a month,  we will share with you, what we have being doing at Mice
 
  
 
-## :memo: Where do We start?
+## Where do We start?
 The idea of Knowledge Inventory  is to provide quick, easy access to a growing collection of valuables informations, with links to articles, books, tools that could help a vibrant group of practitioners who actively facilitate knowledge capture, storage, reuse and sharing across their organization.
 If you have more to add, please write to us  [info] [at] [micelio] [dot] [pt] .
 
