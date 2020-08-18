@@ -14,7 +14,7 @@ A ideia do Inventário do Conhecimento é fornecer acesso rápido e fácil a uma
 Se tem mais a acrescentar, por favor escreva-nos [info] [at] [micelio] [dot] [pt] .
 
 ### Sites
-1. The [Community Tool Box](https://ctb.ku.edu/en/table-of-contents) é um recurso online gratuito para aqueles que trabalham na construção de comunidades mais saudáveis e na promoção de mudanças sociais. Oferece milhares de páginas com dicas e ferramentas.
+1. [Community Tool Box](https://ctb.ku.edu/en/table-of-contents) é um recurso online gratuito para aqueles que trabalham na construção de comunidades mais saudáveis e na promoção de mudanças sociais. Oferece milhares de páginas com dicas e ferramentas.
 
 1. [Learning-Organization](https://appel.nasa.gov/wp-content/uploads/2015/11/Learning-Organization.pdf) é aquela que adquire conhecimentos e inova suficientemente rápido para sobreviver e prosperar num ambiente em rápida mudança, abraçando características que encorajam, apoiam e promovem a participação.
 1. [How to Welcome & Engage People in Community Spaces](https://www.shareable.net/blog/how-to-welcome-and-engage-people-in-community-spaces)
@@ -30,9 +30,9 @@ A economia solidária satisfaz as necessidades humanas através de actividades e
 ### Handbooks
 Exemplos de organizações descentralizadas que têm um manual público, transparente e bem documentado que explica como funcionam (por exemplo, tomada de decisões, papéis, instrumentos de comunicação, etc.) [source](https://hackmd.io/@yHk1snI9T9SNpiFu2o17oA/Skh_dXNbE?type=view)
 
-1. The Loomio Co-op [Handbook](https://loomio.coop/)
+1. Loomio Co-op [Handbook](https://loomio.coop/)
 
-1. The [Enspiral Handbook](http://handbook.enspiral.com/) explica como se auto-governam com cerca de 200 pessoas.
+1. [Enspiral Handbook](http://handbook.enspiral.com/) explica como se auto-governam com cerca de 200 pessoas.
 
 1.Plataforma é uma organização de  arte / educação / investigação / activistivismo. [Social Justice Waging System](https://platformlondon.org/wp-content/uploads/2011/09/social-justice-waging-system-dec-2005.pdf) é impressionante.
 
