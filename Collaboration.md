@@ -1,17 +1,17 @@
 # Newsletter #1 Collaboration
 
-Hello! Thanks for joint this newsletter.
- 
-Once or twice a month,  we will share with you, what we have being doing at Micelio, list of links, articles, books, videos, podcasts and tool that caught our attention.
+Olá! Obrigado por se juntarem a nós.
+
+Uma ou duas vezes por mês, partilharemos aqui, o que temos feito na Micelio, partilharemos tambem lista de links, artigos, livros, vídeos, podcasts e ferramentas que achamos interessantes.
 
 
 ###### tags: `Collaboration, Knowledge, Newsletter`
 
  
 
-## Where do We start?
-The idea of Knowledge Inventory  is to provide quick, easy access to a growing collection of valuables informations, with links to articles, books, tools that could help a vibrant group of practitioners who actively facilitate knowledge capture, storage, reuse and sharing across their organization.
-If you have more to add, please write to us  [info] [at] [micelio] [dot] [pt] .
+## Por onde começamos?
+A ideia do Inventário do Conhecimento é fornecer acesso rápido e fácil a uma colecção crescente de informações de valor, com ligações a artigos, livros, ferramentas que podem ajudar profissionalmente, e que facilitam activamente a captura, armazenamento, reutilização e partilha de conhecimento em toda a sua organização.
+Se tem mais a acrescentar, por favor escreva-nos [info] [at] [micelio] [dot] [pt] .
 
 ### Sites
 1. The [Community Tool Box](https://ctb.ku.edu/en/table-of-contents)  is a free, online resource for those working to build healthier communities and bring about social change. It offers thousands of pages of tips and tools for taking action in communities.
