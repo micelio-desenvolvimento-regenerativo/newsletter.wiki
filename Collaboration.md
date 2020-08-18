@@ -14,60 +14,56 @@ A ideia do Inventário do Conhecimento é fornecer acesso rápido e fácil a uma
 Se tem mais a acrescentar, por favor escreva-nos [info] [at] [micelio] [dot] [pt] .
 
 ### Sites
-1. The [Community Tool Box](https://ctb.ku.edu/en/table-of-contents)  is a free, online resource for those working to build healthier communities and bring about social change. It offers thousands of pages of tips and tools for taking action in communities.
+1. The [Community Tool Box](https://ctb.ku.edu/en/table-of-contents) é um recurso online gratuito para aqueles que trabalham na construção de comunidades mais saudáveis e na promoção de mudanças sociais. Oferece milhares de páginas com dicas e ferramentas.
 
-1. [Learning-Organization](https://appel.nasa.gov/wp-content/uploads/2015/11/Learning-Organization.pdf)  is one that acquires knowledge and innovates fast enough to survive and thrive in a rapidly changing environment by embracing characteristics that encourage, support and promote participation.
-
+1. [Learning-Organization](https://appel.nasa.gov/wp-content/uploads/2015/11/Learning-Organization.pdf) é aquela que adquire conhecimentos e inova suficientemente rápido para sobreviver e prosperar num ambiente em rápida mudança, abraçando características que encorajam, apoiam e promovem a participação.
 1. [How to Welcome & Engage People in Community Spaces](https://www.shareable.net/blog/how-to-welcome-and-engage-people-in-community-spaces)
-Why do some community spaces thrive while others struggle or fail? A lot of it comes down to how people are welcomed.
+Porque é que alguns espaços comunitários prosperam enquanto outros falham? Muito se resume à forma como as pessoas são acolhidas.
 
-1. [Community Rule](http://communityrule.info/) - a governance toolkit for great communities, featuring templates for many different approaches to decision-making.
+1. [Community Rule](http://communityrule.info/) - um conjunto de ferramentas de governação para grandes comunidades, com modelos para muitas abordagens diferentes à tomada de decisões.
 
-1. [Art of Hosting (Conversations That Matter)](http://www.artofhosting.org) The Art of Hosting is an approach to leadership that scales up from the personal to the systemic using personal practice, dialogue, facilitation and the co-creation of innovation to address complex challenges.
+1. [Art of Hosting (Conversations That Matter)](http://www.artofhosting.org) A Arte de Acolher é uma abordagem à liderança que se estende do pessoal ao sistémico, utilizando a prática pessoal, o diálogo, a facilitação e a co-criação da inovação para enfrentar desafios complexos.
 
-1. [SolidarityNYC](http://solidaritynyc.org/#/) connects, supports, and promotes New York City’s solidarity economy.
-The solidarity economy meets human needs through economic activities–like the production and exchange of goods and services–that reinforce values of justice, ecological sustainability, cooperation, and democracy.
+1. [SolidarityNYC](http://solidaritynyc.org/#/) liga, apoia, e promove a economia solidária da cidade de Nova Iorque.
+A economia solidária satisfaz as necessidades humanas através de actividades económicas - como a produção e intercâmbio de bens e serviços - que reforçam os valores da justiça, sustentabilidade ecológica, cooperação e democracia.
 
 ### Handbooks
-Examples of decentralised organisations that have a public, transparent, well-documented handbook that explains how they work (e.g. decision making, roles, communications tools, etc) [source](https://hackmd.io/@yHk1snI9T9SNpiFu2o17oA/Skh_dXNbE?type=view)
+Exemplos de organizações descentralizadas que têm um manual público, transparente e bem documentado que explica como funcionam (por exemplo, tomada de decisões, papéis, instrumentos de comunicação, etc.) [source](https://hackmd.io/@yHk1snI9T9SNpiFu2o17oA/Skh_dXNbE?type=view)
 
 1. The Loomio Co-op [Handbook](https://loomio.coop/)
 
-1. The [Enspiral Handbook](http://handbook.enspiral.com/) explains how we self-govern with around 200 people.
+1. The [Enspiral Handbook](http://handbook.enspiral.com/) explica como se auto-governam com cerca de 200 pessoas.
 
-1. Platform is an arts /education / research /activism org. No public handbook, but their [Social Justice Waging System](https://platformlondon.org/wp-content/uploads/2011/09/social-justice-waging-system-dec-2005.pdf) is impressive.
+1.Plataforma é uma organização de  arte / educação / investigação / activistivismo. [Social Justice Waging System](https://platformlondon.org/wp-content/uploads/2011/09/social-justice-waging-system-dec-2005.pdf) é impressionante.
 
-1. Guide to the [Extinction Rebellion UK self-organising system](https://docs.google.com/document/d/1V708TO8N96vNvG0husfFnv9aY3dVcoE8Y3Z8t7jhL_A/edit)
+1. O Guia [Extinction Rebellion UK self-organising system](https://docs.google.com/document/d/1V708TO8N96vNvG0husfFnv9aY3dVcoE8Y3Z8t7jhL_A/edit)
 
 ### Toolkits, Books
 
-1. [Future Togetherness Handbook](https://www.notion.so/Future-Togetherness-Handbook-3ea8b4d78fbc47028f4854ec052e7316) - a wiki full of Practices for Community Resilience and Vision curated by Human Systems
+1. [Future Togetherness Handbook](https://www.notion.so/Future-Togetherness-Handbook-3ea8b4d78fbc47028f4854ec052e7316) - um wiki cheio de Práticas de Resiliência Comunitária com a Curadoria de Human Systems
 
-1. [DIY](https://diytoolkit.org/tools/) Collection of the best, practical social inovation tools in one place.
+1. [DIY](https://diytoolkit.org/tools/) Colecção dos melhores e mais práticos instrumentos de inovação social num só lugar.
 
-1. [Nesta Collective Intelligence Design Playbook](https://www.nesta.org.uk/toolkit/collective-intelligence-design-playbook/) - tools, tactics and methods to harness the
-power of people, data and technology to solve global challenges.
+1. [Nesta Collective Intelligence Design Playbook](https://www.nesta.org.uk/toolkit/collective-intelligence-design-playbook/) - ferramentas, tácticas e métodos para usar o poder das pessoas, dos dados e da tecnologia para resolver os desafios globais.
 
-1. [Reinventing Work] (https://www.reinventing.work/home)   co-founder Mark Eddleston has collated his favourite self-management & new ways of working resources.
+1. [Reinventing Work] (https://www.reinventing.work/home) O co-fundador Mark Eddleston reuniu as suas ferramentas de  auto-gestão favoritas e novas formas de trabalhar os recursos.
 
-1. [The Toolbox Toolbox:](http://www.toolboxtoolbox.com/index.html) a curated list of the best analogue and digital toolboxes and methods from companies, institutions and thinkers.
+1. [The Toolbox Toolbox:](http://www.toolboxtoolbox.com/index.html) das melhores listas de ferramentas e métodos analógicos e digitais de empresas, instituições e pensadores.
 
-1. [Reinventing Organisations][http://www.reinventingorganizations.com/] by Frederic Laloux is a really influential book sharing case studies of large organisations in different sectors, successfully operating without centralised management systems. Good wiki too.
+1. [Reinventing Organisations][http://www.reinventingorganizations.com/] por Frederic Laloux é um livro realmente influente que partilha estudos de casos de grandes organizações em diferentes sectores, operando com sucesso sem sistemas de gestão centralizada. Também é um bom wiki.
+1. [Insights for the Journey](https://thejourney.reinventingorganizations.com/videos.html) – série de vídeos para acompanhar o livro Reinventing Organizations da Laloux
 
-1. [Insights for the Journey](https://thejourney.reinventingorganizations.com/videos.html) – video series to accompany the Reinventing Organizations book by Laloux
+1. [Sociocracy 3.0](https://sociocracy30.org/) – um guia livre e aberto para desenvolver orgs ágeis, resilientes e baseados no consentimento
 
-1. [Sociocracy 3.0](https://sociocracy30.org/) – a free & open guide to developing agile, resilient, consent-based orgs
-
-1. [Patterns for cooperative networks and associations:](https://thenextsystem.org/learn/stories/patterns-cooperative-networks-and-associations) A typology of structures for cooperative association.
+1. [Patterns for cooperative networks and associations:](https://thenextsystem.org/learn/stories/patterns-cooperative-networks-and-associations) Uma tipologia de estruturas para associação cooperativa.
 
 ### Tools
-1. [Confluence](https://www.atlassian.com/software/confluence) is a collaboration wiki tool used to help teams to collaborate and share knowledge efficiently. 
+1. [Confluence](https://www.atlassian.com/software/confluence) é uma ferramenta wiki de colaboração utilizada para ajudar as equipas a colaborar e partilhar conhecimentos de forma eficiente. 
 
 
-1. [Atlassian](https://www.atlassian.com/team-playbook) Team Playbook - toolkit for effective self-managed teams, by the makers of Trello.
+1. [Atlassian](https://www.atlassian.com/team-playbook) Team Playbook - kit de ferramentas para equipas auto-geridas eficazes, pelos desenvolvedores do Trello.
 
-1. [Repair Cafés](https://repaircafe.org/) are free meeting places and they’re all about repairing things (together).
-
+1. [Repair Cafés](https://repaircafe.org/) são locais de encontro livres e têm tudo a ver com a reparação de coisas (em conjunto).
 
 
 
