@@ -1,4 +1,4 @@
-# Newsletter #1 Collaboration
+# Newsletter #1 Colaboração
 
 Olá! Obrigado por se juntarem a nós.
 
