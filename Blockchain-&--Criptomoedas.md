@@ -1,7 +1,5 @@
-# My first HackMD note (change me!)
-
-###### tags: Criptomoedas, Blockchain,Bitcoin 
-
+# Newsletter #2 Blockchain & Criptomoedas
+###### tags: Criptomoedas, Blockchain, Bitcoin, Knowledge, Newsletter
 
 ## Por onde começamos?
 
@@ -21,9 +19,17 @@ Blockchain tem as seguintes características principais:
 
 **Imutabilidade:** Nenhum participante pode adulterar uma transacção depois de esta ter sido registada no livro razão. Se uma transacção estiver em erro, deve ser utilizada uma nova transacção para inverter o erro, e ambas as transacções são então visíveis.
 
-**Finalidade:** Um único livro-razão partilhado proporciona um lugar para determinar a propriedade de um activo ou a conclusão de uma transacção.
 
 
+### Criptomoedas
+
+* A criptomoeda é um meio de troca baseado na Internet que usa funções criptográficas para realizar transações financeiras. As criptomoedas alavancam a tecnologia blockchain para obter descentralização, transparência e imutabilidade.
+
+* A característica mais importante de uma criptomoeda é que ela não é controlada por nenhuma autoridade central: a natureza descentralizada do blockchain torna as criptomoedas teoricamente imunes às velhas formas de controle e interferência do governo.
+
+* As criptomoedas podem ser enviadas diretamente entre duas partes por meio do uso de chaves privadas e públicas. Essas transferências podem ser feitas com taxas de processamento mínimas, permitindo que os usuários evitem as taxas altas cobradas pelas instituições financeiras tradicionais.
+
+[fonte](https://blockgeeks.com/guides/what-is-cryptocurrency/)
 ***
 
 1. [Blockchain 101 in five minutes](https://www.ibm.com/uk-en/blockchain/what-is-blockchain)
@@ -32,9 +38,18 @@ Conheça os fundamentos da tecnologia blockchain: como os blocos contêm dados q
 Aprenda como a natureza descentralizada do blockchain o diferencia da manutenção de registros tradicionais, o valor de um blockchain com permissão para transações de negócios e como o blockchain promove novos níveis de confiança e transparência.
 
 1. [O que é tecnologia Blockchain? Um guia passo a passo para iniciantes](https://blockgeeks.com/guides/what-is-blockchain-technology/)
-Neste guia, explicam o que é a tecnologia blockchain e quais são suas propriedades que a tornam tão única.
+Neste guia, explicam o que é a tecnologia blockchain e quais são suas propriedades que a tornam tão única.. 
 
 
+1. [Como negociar criptomoeda - Guia definitivo](https://blockgeeks.com/guides/how-to-trade-cryptocurrency//)
 
 
+### Documentarios
 
+[Bitcoin DOCUMENTARY | Crypto News | Cryptocurrencies | Inside the Cryptokingdom | Blockchain](https://www.youtube.com/watch?v=Tc7M91bp_u8)
+
+Inside the Crypto-Kingdom: The Genesis, Documentary - O que é bitcoin? Voltamos ao dia em que Satoshi Nakamoto propôs uma nova forma radical de dinheiro eletrônico. A série viaja por um cenário onde o virtual e o físico se entrelaçam, onde conceitos aparentemente abstratos como bitcoin, criptomoeda e blockchain inspiraram libertários, financeiros e empreendedores a se lançar na tecnologia e explorar seu potencial para o futuro. Alguns vêem isso como uma revolução, outros vêem a perspectiva de grandes lucros e muitos se perdem no meio - vítimas de golpes, hacks ou ingenuidade. Viajamos pela América Latina e Ásia em busca da verdade por trás do hype.
+
+[Bitcoin: The End Of Money As We Know It](https://www.youtube.com/watch?v=yz8ymvqUMrU)
+
+Traça a história do dinheiro desde as sociedades de trocas do mundo antigo até o Wall St. O documentário expõe as práticas dos bancos centrais e os atores financeiros duvidosos que colocaram o mundo de joelhos na última crise. Ele destaca a influência do governo no processo de criação de dinheiro e como isso causa inflação. Além disso, este filme explica como a maior parte do dinheiro que usamos hoje é criada do nada pelos bancos quando eles criam dívidas. De alcance épico, este filme examina os padrões de inovação tecnológica e questiona tudo o que você pensava que sabia sobre dinheiro. 
