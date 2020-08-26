@@ -32,6 +32,8 @@ Blockchain tem as seguintes características principais:
 [fonte](https://blockgeeks.com/guides/what-is-cryptocurrency/)
 ***
 
+1. [Como um blockchain funciona - Explicação simples](https://www.youtube.com/watch?v=SSo_EIwHSd4)
+
 1. [Blockchain 101 in five minutes](https://www.ibm.com/uk-en/blockchain/what-is-blockchain)
 O que é Blockchain?
 Conheça os fundamentos da tecnologia blockchain: como os blocos contêm dados que representam qualquer coisa de valor, como eles são cronologicamente conectados em uma cadeia imutável e as diferenças entre blockchain e criptomoedas como Bitcoin.
@@ -51,7 +53,9 @@ Como posso comprar Bitcoin?
 
 1. [How Blockchain Technology Is Aiding The Rise Of The Sharing Economy](https://hackernoon.com/how-blockchain-technology-is-aiding-the-rise-of-the-sharing-economy-rqi3yow)
 
-[Blockchain technology isn't just for cryptocurrencies. Reporter Michael del Castillo looks at how some companies are using it to transform how they do business.](https://www.youtube.com/watch?v=ahWcUZfSufI)
+1. [Blockchain technology isn't just for cryptocurrencies.](https://www.youtube.com/watch?v=ahWcUZfSufI) Reporter Michael del Castillo looks at how some companies are using it to transform how they do business.
+
+1. [TxStreet.com is a live cryptocurrency transaction visualizer](https://txstreet.com/v/btc-eth)
 
 
 
