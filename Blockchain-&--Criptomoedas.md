@@ -32,7 +32,7 @@ Blockchain tem as seguintes características principais:
 [fonte](https://blockgeeks.com/guides/what-is-cryptocurrency/)
 ***
 
-1. [Como um blockchain funciona - Explicação simples](https://www.youtube.com/watch?v=SSo_EIwHSd4)
+1. [Como funciona o blockchain](https://www.youtube.com/watch?v=SSo_EIwHSd4)- Explicação simples
 
 1. [Blockchain 101 in five minutes](https://www.ibm.com/uk-en/blockchain/what-is-blockchain)
 O que é Blockchain?
