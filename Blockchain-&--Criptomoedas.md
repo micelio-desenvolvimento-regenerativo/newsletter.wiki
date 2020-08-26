@@ -3,7 +3,7 @@
 
 ## Por onde começamos?
 
-Tudo o que você precisa saber sobre o que é blockchain, como funciona eo os seus fundamentos.
+Informações básicas sobre o que é blockchain e criptomoedas, como funcionam e os seus fundamentos.
 
 
 ### Blockchain
