@@ -43,13 +43,24 @@ Neste guia, explicam o que é a tecnologia blockchain e quais são suas propried
 
 1. [Como negociar criptomoeda - Guia definitivo](https://blockgeeks.com/guides/how-to-trade-cryptocurrency//)
 
+1. [Learn Crypto Your Go-To Crypto Resource](https://gemini.com/learn)
+O que é Bitcoin?
+Como faço para armazenar Bitcoin com segurança?
+Como faço para investir e negociar Bitcoin?
+Como posso comprar Bitcoin?
+
+1. [How Blockchain Technology Is Aiding The Rise Of The Sharing Economy](https://hackernoon.com/how-blockchain-technology-is-aiding-the-rise-of-the-sharing-economy-rqi3yow)
+
+[Blockchain technology isn't just for cryptocurrencies. Reporter Michael del Castillo looks at how some companies are using it to transform how they do business.](https://www.youtube.com/watch?v=ahWcUZfSufI)
+
+
+
 
 ### Documentarios
 
-[Bitcoin DOCUMENTARY | Crypto News | Cryptocurrencies | Inside the Cryptokingdom | Blockchain](https://www.youtube.com/watch?v=Tc7M91bp_u8)
+[Inside the Crypto-Kingdom: The Genesis, Documentary](https://www.youtube.com/watch?v=Tc7M91bp_u8)
+O que é bitcoin? Voltamos ao dia em que Satoshi Nakamoto propôs uma nova forma radical de dinheiro eletrônico. A série viaja por um cenário onde o virtual e o físico se entrelaçam, onde conceitos aparentemente abstratos como bitcoin, criptomoeda e blockchain inspiraram libertários, financeiros e empreendedores a se lançar na tecnologia e explorar seu potencial para o futuro. Alguns vêem isso como uma revolução, outros vêem a perspectiva de grandes lucros e muitos se perdem no meio - vítimas de golpes, hacks ou ingenuidade. Viajamos pela América Latina e Ásia em busca da verdade por trás do hype.
 
-Inside the Crypto-Kingdom: The Genesis, Documentary - O que é bitcoin? Voltamos ao dia em que Satoshi Nakamoto propôs uma nova forma radical de dinheiro eletrônico. A série viaja por um cenário onde o virtual e o físico se entrelaçam, onde conceitos aparentemente abstratos como bitcoin, criptomoeda e blockchain inspiraram libertários, financeiros e empreendedores a se lançar na tecnologia e explorar seu potencial para o futuro. Alguns vêem isso como uma revolução, outros vêem a perspectiva de grandes lucros e muitos se perdem no meio - vítimas de golpes, hacks ou ingenuidade. Viajamos pela América Latina e Ásia em busca da verdade por trás do hype.
 
 [Bitcoin: The End Of Money As We Know It](https://www.youtube.com/watch?v=yz8ymvqUMrU)
-
 Traça a história do dinheiro desde as sociedades de trocas do mundo antigo até o Wall St. O documentário expõe as práticas dos bancos centrais e os atores financeiros duvidosos que colocaram o mundo de joelhos na última crise. Ele destaca a influência do governo no processo de criação de dinheiro e como isso causa inflação. Além disso, este filme explica como a maior parte do dinheiro que usamos hoje é criada do nada pelos bancos quando eles criam dívidas. De alcance épico, este filme examina os padrões de inovação tecnológica e questiona tudo o que você pensava que sabia sobre dinheiro. 
