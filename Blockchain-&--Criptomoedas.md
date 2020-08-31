@@ -9,7 +9,7 @@ Informações básicas sobre o que é blockchain e criptomoedas, como funcionam 
 ### Blockchain
 
 **Blockchain** é um livro-razão partilhado e imutável que facilita o processo de registo de transacções e seguimento de activos numa rede empresarial. Um activo pode ser tangível (uma casa, um carro,
-dinheiro, terra) ou intangível (propriedade intelectual, patentes, direitos de cópia, marca). Praticamente qualquer coisa de valor pode ser rastreada e comercializada numa rede em cadeia de bloqueio, reduzindo o risco e reduzindo os custos para todos os envolvidos.
+dinheiro, terra) ou intangível (propriedade intelectual, patentes, direitos de cópia, marca). Praticamente qualquer coisa de valor pode ser rastreada e comercializada numa rede em Blockchain, reduzindo o risco e reduzindo os custos para todos os envolvidos.
 
 Blockchain tem as seguintes características principais:
 
