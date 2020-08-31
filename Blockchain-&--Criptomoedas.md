@@ -29,6 +29,34 @@ Blockchain tem as seguintes características principais:
 
 * As criptomoedas podem ser enviadas diretamente entre duas partes por meio do uso de chaves privadas e públicas. Essas transferências podem ser feitas com taxas de processamento mínimas, permitindo que os usuários evitem as taxas altas cobradas pelas instituições financeiras tradicionais.
 
+### Tudo sobre Carteiras Digitais
+O que interessa aprender sobre carteiras digitais: como funcionam, como mantê-las seguras e que vantagens podem oferecer.  
+
+As carteiras criptográficas são geralmente descritas em duas categorias: Hot Wallets e as Cold Wallets.
+As hot wallets estão ligadas à Internet e têm um acesso mais fácil aos mercados. Entretanto, as cold wallets estão desligadas da Internet e são boas para guardar os seus bens a longo prazo. 
+
+Contudo, as carteiras não são simplesmente divididas em hots e colds Dentro destas categorias, existem quatro tipos principais de carteiras: bolsa, software, hardware, e papel. Cada tipo de carteira vem com as suas próprias vantagens e desafios distintos. 
+
+### Exchange Wallet  
+
+Podemos considerar a Exchange Wallet como uma wallet baseada na web hospedada por uma troca (como Bittrex) para todos os seus bens. A maior vantagem de uma Exchange, é que pode armazenar muitas criptomoedas diferentes numa única conta e aceder ao seu cripto a partir de qualquer lugar, a qualquer momento. Por ser baseado na web, não precisa de um dispositivo físico, aplicação ou pedaço de papel para aceder a uma exchange.
+
+### Software Wallet
+
+Software Wallet é uma aplicação de confiança que pode descarregar no seu telefone ou utilizar no seu PC.  A vantagem de uma boa software wallet é que ela vive no seu smartphone e oferece-lhe uma alternativa conveniente para armazenar fundos a longo prazo. 
+
+
+https://bittrex.com/discover/all-about-digital-wallets
+
+
+
+
+
+
+
+
+
+
 [fonte](https://blockgeeks.com/guides/what-is-cryptocurrency/)
 ***
 
