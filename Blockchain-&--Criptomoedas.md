@@ -36,18 +36,21 @@ Blockchain tem as seguintes características principais:
 
 1. [Como funciona o blockchain](https://www.youtube.com/watch?v=SSo_EIwHSd4)- Explicação simples
 
-1. [Blockchain 101 in five minutes](https://www.ibm.com/uk-en/blockchain/what-is-blockchain)
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/SSo_EIwHSd4/0.jpg)](http://www.youtube.com/watch?v=SSo_EIwHSd4)
+
+
+2. [Blockchain 101 in five minutes](https://www.ibm.com/uk-en/blockchain/what-is-blockchain)
 O que é Blockchain?
 Conheça os fundamentos da tecnologia blockchain: como os blocos contêm dados que representam qualquer coisa de valor, como eles são cronologicamente conectados em uma cadeia imutável e as diferenças entre blockchain e criptomoedas como Bitcoin.
 Aprenda como a natureza descentralizada do blockchain o diferencia da manutenção de registros tradicionais, o valor de um blockchain com permissão para transações de negócios e como o blockchain promove novos níveis de confiança e transparência.
 
-1. [O que é tecnologia Blockchain? Um guia passo a passo para iniciantes](https://blockgeeks.com/guides/what-is-blockchain-technology/)
+3. [O que é tecnologia Blockchain? Um guia passo a passo para iniciantes](https://blockgeeks.com/guides/what-is-blockchain-technology/)
 Neste guia, explicam o que é a tecnologia blockchain e quais são suas propriedades que a tornam tão única.. 
 
 
-1. [Como negociar criptomoeda - Guia definitivo](https://blockgeeks.com/guides/how-to-trade-cryptocurrency//)
+4. [Como negociar criptomoeda - Guia definitivo](https://blockgeeks.com/guides/how-to-trade-cryptocurrency//)
 
-1. [Learn Crypto Your Go-To Crypto Resource](https://gemini.com/learn)
+6. [Learn Crypto Your Go-To Crypto Resource](https://gemini.com/learn)
 O que é Bitcoin?
 Como faço para armazenar Bitcoin com segurança?
 Como faço para investir e negociar Bitcoin?
@@ -57,7 +60,11 @@ Como posso comprar Bitcoin?
 
 1. [Blockchain technology isn't just for cryptocurrencies.](https://www.youtube.com/watch?v=ahWcUZfSufI) Reporter Michael del Castillo looks at how some companies are using it to transform how they do business.
 
-1. [TxStreet.com is a live cryptocurrency transaction visualizer](https://txstreet.com/v/btc-eth)
+
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/ahWcUZfSufI/0.jpg)](http://www.youtube.com/watch?v=ahWcUZfSufI)
+
+
+8. [TxStreet.com is a live cryptocurrency transaction visualizer](https://txstreet.com/v/btc-eth)
 
 
 
@@ -67,6 +74,11 @@ Como posso comprar Bitcoin?
 [Inside the Crypto-Kingdom: The Genesis, Documentary](https://www.youtube.com/watch?v=Tc7M91bp_u8)
 O que é bitcoin? Voltamos ao dia em que Satoshi Nakamoto propôs uma nova forma radical de dinheiro eletrônico. A série viaja por um cenário onde o virtual e o físico se entrelaçam, onde conceitos aparentemente abstratos como bitcoin, criptomoeda e blockchain inspiraram libertários, financeiros e empreendedores a se lançar na tecnologia e explorar seu potencial para o futuro. Alguns vêem isso como uma revolução, outros vêem a perspectiva de grandes lucros e muitos se perdem no meio - vítimas de golpes, hacks ou ingenuidade. Viajamos pela América Latina e Ásia em busca da verdade por trás do hype.
 
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/Tc7M91bp_u8/0.jpg)](http://www.youtube.com/watch?v=Tc7M91bp_u8)
+
 
 [Bitcoin: The End Of Money As We Know It](https://www.youtube.com/watch?v=yz8ymvqUMrU)
 Traça a história do dinheiro desde as sociedades de trocas do mundo antigo até o Wall St. O documentário expõe as práticas dos bancos centrais e os atores financeiros duvidosos que colocaram o mundo de joelhos na última crise. Ele destaca a influência do governo no processo de criação de dinheiro e como isso causa inflação. Além disso, este filme explica como a maior parte do dinheiro que usamos hoje é criada do nada pelos bancos quando eles criam dívidas. De alcance épico, este filme examina os padrões de inovação tecnológica e questiona tudo o que você pensava que sabia sobre dinheiro. 
+
+
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/yz8ymvqUMrU/0.jpg)](http://www.youtube.com/watch?v=yz8ymvqUMrU)
