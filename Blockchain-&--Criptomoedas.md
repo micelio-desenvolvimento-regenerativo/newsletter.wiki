@@ -39,15 +39,17 @@ Contudo, as carteiras não são simplesmente divididas em hots e colds Dentro de
 
 ### Exchange Wallet  
 
-Podemos considerar a Exchange Wallet como uma wallet baseada na web hospedada por uma troca (como Bittrex) para todos os seus bens. A maior vantagem de uma Exchange, é que pode armazenar muitas criptomoedas diferentes numa única conta e aceder ao seu cripto a partir de qualquer lugar, a qualquer momento. Por ser baseado na web, não precisa de um dispositivo físico, aplicação ou pedaço de papel para aceder a uma exchange.
+Podemos considerar a Exchange Wallet como uma wallet baseada na web hospedada por uma troca para todos os seus criptos. A maior vantagem de uma Exchange, é que pode armazenar muitas criptomoedas diferentes numa única conta e aceder ao seu cripto a partir de qualquer lugar, a qualquer momento. Por ser baseado na web, não precisa de um dispositivo físico, aplicação ou pedaço de papel para aceder a uma exchange.
 
 ### Software Wallet
 
 Software Wallet é uma aplicação de confiança que pode descarregar no seu telefone ou utilizar no seu PC.  A vantagem de uma boa software wallet é que ela vive no seu smartphone e oferece-lhe uma alternativa conveniente para armazenar fundos a longo prazo. 
 
 
-https://bittrex.com/discover/all-about-digital-wallets
+### Hardware Wallet
 
+É um pequeno dispositivo que se liga à sua porta USB e gera uma chave privada offline enquanto exibe uma chave pública para permitir transferências criptográficas. 
+Só podem ser acedidas pela pessoa que detém o dispositivo, no entanto, isto também significa que corre o risco de perder toda a sua criptografia se alguém lhe roubar o dispositivo.
 
 
 
