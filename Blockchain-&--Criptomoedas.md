@@ -29,8 +29,24 @@ Blockchain tem as seguintes características principais:
 
 * As criptomoedas podem ser enviadas diretamente entre duas partes por meio do uso de chaves privadas e públicas. Essas transferências podem ser feitas com taxas de processamento mínimas, permitindo que os usuários evitem as taxas altas cobradas pelas instituições financeiras tradicionais.
 
+
+
+
+
 ### Tudo sobre Carteiras Digitais
 O que interessa aprender sobre carteiras digitais: como funcionam, como mantê-las seguras e que vantagens podem oferecer.  
+
+Quando ouvimos a palavra "wallet", pensamos muitas vezes numa bolsa onde podemos guardar dinheiro físico. As moedas criptográficas não têm uma forma digital e a forma como controlamos o fluxo destas moedas é através das nossas chaves privadas e endereços públicos. 
+
+Numa carteira normal, podemos desempenhar duas funções:
+
+Colocar o dinheiro dentro da carteira para o guardar.
+Tirar-lhe o dinheiro para o dar a outra pessoa.
+
+Nas criptomoedass:
+
+O seu endereço público é para onde as pessoas lhe podem enviar os criptos.
+Pode desbloquear o seu criptos e utilizá-los da forma que quiser com a sua chave privada.
 
 As carteiras criptográficas são geralmente descritas em duas categorias: Hot Wallets e as Cold Wallets.
 As hot wallets estão ligadas à Internet e têm um acesso mais fácil aos mercados. Entretanto, as cold wallets estão desligadas da Internet e são boas para guardar os seus bens a longo prazo. 
